@@ -2,6 +2,13 @@
 
 > **Difficulty:** Beginner &nbsp;|&nbsp; **Estimated Time:** 3–4 hours &nbsp;|&nbsp; **IaC:** Terraform &nbsp;|&nbsp; **Cloud:** Microsoft Azure
 
+
+**[▶ Watch me build this on Loom](https://www.loom.com/share/84af602f9fdb4ea68cc3e0453615d011)**
+
+---
+
+**Author:** Dane Willms [LinkedIn](https://www.linkedin.com/in/dane-willms-3612a9281/) · [GitHub](https://github.com/Dane139)
+
 ---
 
 ## Overview
